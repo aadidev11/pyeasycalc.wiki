@@ -37,13 +37,14 @@ python
 Copy
 Edit
 import pyeasycalc
-
+```python
 print(pyeasycalc.is_prime(19))         # True
 print(pyeasycalc.is_even(10))          # True
 print(pyeasycalc.is_str_palindrome("madam"))  # True
 print(pyeasycalc.f_to_c(100))          # 37.77777777777778
 print(pyeasycalc.avg_list([1, 2, 3, 4])) # 2.5
 print(pyeasycalc.fact(6))               # 720
+````
 Function Reference
 Number Tests
 is_prime(n: int) -> bool
