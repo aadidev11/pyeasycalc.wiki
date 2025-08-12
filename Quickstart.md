@@ -16,7 +16,7 @@ print(pec.avg_list([1, 2, 3, 4])) # Returns average 2.5
 
 - [Installation](Installation)  
 - [Quickstart](Quickstart)  
-- [Function Reference](Function-Reference)  
+- [Function Reference](Function‐Reference)  
 - [Contributing](Contributing)  
 - [License](License)
 
