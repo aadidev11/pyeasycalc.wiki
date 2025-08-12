@@ -6,6 +6,7 @@ See the ([License](https://github.com/aadidev11/pyeasycalc/blob/main/LICENSE)) f
 
 ## Quick Links
 
+- [Home](Home)
 - [Installation](Installation)  
 - [Quickstart](Quickstart)  
 - [Function Reference](Function‐Reference)  
