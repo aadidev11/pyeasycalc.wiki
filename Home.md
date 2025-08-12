@@ -9,6 +9,7 @@ Explore the sections to get started quickly and understand each feature.
 
 ## Quick Links
 
+- [Home](Home) 
 - [Installation](Installation)  
 - [Quickstart](Quickstart)  
 - [Function Reference](Function-Reference)  
