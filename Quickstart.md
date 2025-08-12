@@ -14,10 +14,10 @@ print(pec.avg_list([1, 2, 3, 4])) # Returns average 2.5
 ```
 ## Quick Links
 
-- [Home](https://github.com/aadidev11/pyeasycalc/wiki)
-- [Installation](https://github.com/aadidev11/pyeasycalc/wiki/Installation)
-- [Usage](https://github.com/aadidev11/pyeasycalc/wiki/Usage)
-- [Function Reference](https://github.com/aadidev11/pyeasycalc/wiki/Function-Reference)
-- [Contributing](https://github.com/aadidev11/pyeasycalc/wiki/Contributing)
+- [Installation](Installation)  
+- [Quickstart](Quickstart)  
+- [Function Reference](Function-Reference)  
+- [Contributing](Contributing)  
+- [License](License)
 
----
+--
