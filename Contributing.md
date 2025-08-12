@@ -18,6 +18,6 @@ Thank you for helping improve pyeasycalc!
 
 - [Installation](Installation)  
 - [Quickstart](Quickstart)  
-- [Function Reference](Function-Reference)  
+- [Function Reference](Function‐Reference)  
 - [Contributing](Contributing)  
 - [License](License)
