@@ -18,16 +18,6 @@
 ---
 ---
 
-## Quick Links
-
-- [Home](https://github.com/aadidev11/pyeasycalc/wiki)
-- [Installation](https://github.com/aadidev11/pyeasycalc/wiki/Installation)
-- [Usage](https://github.com/aadidev11/pyeasycalc/wiki/Usage)
-- [Function Reference](https://github.com/aadidev11/pyeasycalc/wiki/Function-Reference)
-- [Contributing](https://github.com/aadidev11/pyeasycalc/wiki/Contributing)
-
----
-
 ## Temperature Conversion
 
 - `f_to_c(f: float) -> float` — Fahrenheit to Celsius.  
@@ -68,3 +58,13 @@
 - `pct(part: number, whole: number) -> float` — Percentage calculation.  
 - `deg_to_rad(deg: float) -> float` — Degrees to radians.  
 - `rad_to_deg(rad: float) -> float` — Radians to degrees.
+
+## Quick Links
+
+- [Home](https://github.com/aadidev11/pyeasycalc/wiki)
+- [Installation](https://github.com/aadidev11/pyeasycalc/wiki/Installation)
+- [Usage](https://github.com/aadidev11/pyeasycalc/wiki/Usage)
+- [Function Reference](https://github.com/aadidev11/pyeasycalc/wiki/Function-Reference)
+- [Contributing](https://github.com/aadidev11/pyeasycalc/wiki/Contributing)
+
+---
