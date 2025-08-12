@@ -13,3 +13,11 @@ Contributions are very welcome! Here's how you can help:
 - Keep functions focused and simple.
 
 Thank you for helping improve pyeasycalc!
+
+## Quick Links
+
+- [Installation](Installation)  
+- [Quickstart](Quickstart)  
+- [Function Reference](Function-Reference)  
+- [Contributing](Contributing)  
+- [License](License)
