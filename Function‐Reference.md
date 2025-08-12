@@ -63,7 +63,7 @@
 
 - [Installation](Installation)  
 - [Quickstart](Quickstart)  
-- [Function Reference](Function-Reference)  
+- [Function Reference](Function‐Reference)  
 - [Contributing](Contributing)  
 - [License](License)
 
