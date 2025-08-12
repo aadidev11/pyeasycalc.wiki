@@ -9,8 +9,8 @@ Explore the sections to get started quickly and understand each feature.
 
 ## Quick Links
 
-- [Installation](Installation.md)  
-- [Quickstart](Quickstart.md)  
-- [Function Reference](FunctionReference.md)  
-- [Contributing](Contributing.md)  
-- [License](License.md)
+- [Installation](Installation)  
+- [Quickstart](Quickstart)  
+- [Function Reference](Function-Reference)  
+- [Contributing](Contributing)  
+- [License](License)
