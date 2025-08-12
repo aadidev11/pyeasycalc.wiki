@@ -16,6 +16,7 @@ Thank you for helping improve pyeasycalc!
 
 ## Quick Links
 
+- [Home](Home)
 - [Installation](Installation)  
 - [Quickstart](Quickstart)  
 - [Function Reference](Function‐Reference)  
