@@ -29,7 +29,7 @@ Install via pip:
 ```bash
 pip install pyeasycalc
 Requires Python 3.6 or newer.
-
+```
 Usage Examples
 Import the library and call functions like:
 
