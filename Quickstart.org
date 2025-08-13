@@ -1,0 +1,91 @@
+#+TITLE: PyEasyCalc Quickstart Guide
+
+* Introduction
+PyEasyCalc is a simple Python library for common math operations, number tests, temperature conversions, and list manipulations. This guide will help new users get started quickly.
+
+* Importing PyEasyCalc
+To use PyEasyCalc in your Python programs:
+
+#+BEGIN_SRC python
+import pyeasycalc
+#+END_SRC
+
+* Basic Usage
+Here are some common operations:
+
+** Number Tests
+Check if a number is prime, even, or odd:
+
+#+BEGIN_SRC python
+print(pyeasycalc.is_prime(7))  # True
+print(pyeasycalc.is_even(4))   # True
+print(pyeasycalc.is_odd(5))    # True
+#+END_SRC
+
+** Temperature Conversions
+Convert between Celsius, Fahrenheit, and Kelvin:
+
+#+BEGIN_SRC python
+celsius = 25
+fahrenheit = pyeasycalc.c_to_f(celsius)
+kelvin = pyeasycalc.c_to_k(celsius)
+print(f"{celsius}°C = {fahrenheit}°F = {kelvin}K")
+#+END_SRC
+
+** List Operations
+Sum, average, and find min/max of a list:
+
+#+BEGIN_SRC python
+numbers = [1, 3, 5, 7, 9]
+print("Sum:", pyeasycalc.sum_list(numbers))
+print("Average:", pyeasycalc.avg_list(numbers))
+print("Min:", pyeasycalc.min_list(numbers))
+print("Max:", pyeasycalc.max_list(numbers))
+#+END_SRC
+
+* Example Programs
+Here are a few simple programs you can build with PyEasyCalc:
+
+** Prime Number Checker
+Ask the user for a number and check if it is prime:
+
+#+BEGIN_SRC python
+num = int(input("Enter a number: "))
+if pyeasycalc.is_prime(num):
+    print(f"{num} is prime!")
+else:
+    print(f"{num} is not prime.")
+#+END_SRC
+
+** Temperature Converter
+Convert a temperature between Celsius and Fahrenheit:
+
+#+BEGIN_SRC python
+temp_c = float(input("Temperature in Celsius: "))
+temp_f = pyeasycalc.c_to_f(temp_c)
+print(f"{temp_c}°C = {temp_f}°F")
+#+END_SRC
+
+** List Statistics
+Compute sum, average, min, max, and range of a list of numbers:
+
+#+BEGIN_SRC python
+nums = [int(x) for x in input("Enter numbers separated by space: ").split()]
+print("Sum:", pyeasycalc.sum_list(nums))
+print("Average:", pyeasycalc.avg_list(nums))
+print("Min:", pyeasycalc.min_list(nums))
+print("Max:", pyeasycalc.max_list(nums))
+print("Range:", pyeasycalc.rng_list(nums))
+#+END_SRC
+
+* Tips
+- Combine functions to create small utilities or scripts for math practice.
+- Use temperature and list operations to automate calculations in everyday tasks.
+- Start simple, then explore the full function reference for advanced utilities.
+
+* Quick Links
+- [[Home][Home]]
+- [[Installation][Installation]]
+- [[Quickstart][Quickstart]]
+- [[Function-Reference][Function Reference
+
